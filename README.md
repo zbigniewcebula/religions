@@ -60,7 +60,7 @@ The interactive preview is `index.html` on `main`.
 - Or serve the repository root, for example `python -m http.server 8000`, and open `http://localhost:8000/`.
 - For GitHub Pages, publish from the `main` branch and the repository root.
 
-The preview shows the traditions as lanes, events in chronological order, splits, the Manichaean merge and dashed influence links. Select an event to see its date, precision, description, dispute notes, sources and commit hash. Search and the region filter dim events that do not match.
+Each dot carries an inline SVG symbol for its tradition, defined in `preview/symbols.js`. Some symbols are historical emblems, such as the ankh, the menorah or the Luther rose. Others are conventional modern symbols, such as the Star of David or the crescent and star, or neutral markers where no emblem is known. The details panel says which kind each symbol is. Disputed events keep a red dashed ring. The preview shows the traditions as lanes, events in chronological order, splits, the Manichaean merge and dashed influence links. Select an event to see its date, precision, description, dispute notes, sources and commit hash. Search and the region filter dim events that do not match.
 
 ## Data
 
@@ -98,7 +98,7 @@ Dates and relationships are simplified. Notable uncertainties are marked in the 
 
 ```
 index.html                 Preview page
-preview/                   Preview styles, script and generated data
+preview/                   Preview styles, script, symbols and generated data
 data/history.json          Traditions, events, influences and sources
 scripts/history_lib.py     Validation and generation
 scripts/validate.py        Validate the data

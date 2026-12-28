@@ -86,6 +86,16 @@ class ValidationTests(unittest.TestCase):
         self.assertEqual(len(order), len(events))
         self.assertTrue(starts)
 
+    def test_every_tradition_has_an_inline_symbol(self):
+        symbols = (ROOT / "preview" / "symbols.js").read_text(encoding="utf-8")
+        data = hl.load_data()
+        for tradition in data["traditions"]:
+            self.assertIn('"%s": {' % tradition["id"], symbols, tradition["id"])
+        index = (ROOT / "index.html").read_text(encoding="utf-8")
+        self.assertIn("preview/symbols.js", index)
+        self.assertNotIn("http://", symbols)
+        self.assertNotIn("https://", symbols)
+
 
 class GenerationTests(unittest.TestCase):
     def setUp(self):

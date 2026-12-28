@@ -72,8 +72,9 @@
   var rowOf = {};
   data.events.forEach(function (e, i) { rowOf[e.id] = i; });
 
-  var colW = 92;
-  var rowH = 34;
+  var colW = 104;
+  var rowH = 50;
+  var nodeR = 17;
   var left = 150;
   var top = 300;
   var width = left + columns.length * colW + 40;
@@ -169,11 +170,25 @@
     data.events.forEach(function (e) {
       var g = el("g", { "class": "event-node" + (matches(e) ? "" : " dim") + (selected === e.id ? " selected" : ""), tabindex: "0", role: "button" });
       var x = xOf(e.tradition), y = yOf(e.id);
+      var color = colorFor(e.tradition);
       g.appendChild(el("circle", {
-        cx: x, cy: y, r: 7,
-        fill: e.disputed ? "#fff" : colorFor(e.tradition),
-        stroke: e.disputed ? "#a32020" : colorFor(e.tradition)
+        cx: x, cy: y, r: nodeR,
+        fill: "#fffdf8",
+        stroke: e.disputed ? "#a32020" : color,
+        "stroke-width": e.disputed ? 3 : 2.5,
+        "stroke-dasharray": e.disputed ? "4 2.5" : "none"
       }));
+      var symbol = (window.RELIGION_SYMBOLS || {})[e.tradition];
+      if (symbol) {
+        var size = nodeR * 1.45;
+        var icon = el("g", {
+          "class": "symbol",
+          transform: "translate(" + (x - size / 2) + " " + (y - size / 2) + ") scale(" + (size / 24) + ")",
+          "pointer-events": "none"
+        });
+        icon.innerHTML = symbol.svg;
+        g.appendChild(icon);
+      }
       g.appendChild(el("title", {}, e.date.display + ": " + e.title));
       g.addEventListener("click", function () { select(e.id); });
       g.addEventListener("keydown", function (ev) {
@@ -203,6 +218,11 @@
     html += "<p>" + escapeHtml(e.description) + "</p>";
     if (e.disputeNote) html += "<p><strong>Dispute:</strong> " + escapeHtml(e.disputeNote) + "</p>";
     if (e.simplified) html += "<p><strong>Simplified:</strong> " + escapeHtml(e.simplified) + "</p>";
+    var sym = (window.RELIGION_SYMBOLS || {})[e.tradition];
+    if (sym) {
+      html += "<div class='symbol-note'><svg viewBox='0 0 24 24' width='40' height='40' aria-hidden='true'>" + sym.svg + "</svg>";
+      html += "<p><strong>Symbol:</strong> " + escapeHtml(sym.name) + " <span class='badge precision'>" + escapeHtml(sym.kind) + "</span><br>" + escapeHtml(sym.note) + "</p></div>";
+    }
     html += "<p class='meta'>Branch: <code>" + escapeHtml(e.branch || t.branch) + "</code>";
     if (e.commit) html += "<br>Commit: <code>" + escapeHtml(e.commit.slice(0, 10)) + "</code>";
     html += "</p>";
