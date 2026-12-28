@@ -1,0 +1,1899 @@
+{
+  "schemaVersion": 1,
+  "title": "Religions history prototype: animism to the Abrahamic religions",
+  "rootTradition": "animism",
+  "rootNote": "The tree starts from animism as a simplified starting point, inspired by Simon E. Davies's diagram The Evolutionary Tree of Religion. It is a modelling choice, not a claim that all religions descend from one original animism.",
+  "branchPrefix": "history/",
+  "traditions": [
+    {
+      "id": "animism",
+      "name": "Animism",
+      "branch": "history/animism",
+      "region": "Prehistoric",
+      "summary": "A modern scholarly label, associated with E. B. Tylor (1871), for beliefs that spirits animate people, animals, places and natural phenomena. Used here only as a simplified root."
+    },
+    {
+      "id": "prehistoric-near-east",
+      "name": "Prehistoric Near Eastern ritual traditions",
+      "branch": "history/prehistoric-near-east",
+      "region": "Near East",
+      "summary": "Ritual and mortuary practices of Epipalaeolithic and Neolithic communities in the Near East, known only from archaeology."
+    },
+    {
+      "id": "mesopotamian-religion",
+      "name": "Mesopotamian religion",
+      "branch": "history/mesopotamian-religion",
+      "region": "Mesopotamia",
+      "summary": "The religions of Sumer, Akkad, Babylonia and Assyria, centred on city gods and temple cults."
+    },
+    {
+      "id": "egyptian-religion",
+      "name": "Ancient Egyptian religion",
+      "branch": "history/egyptian-religion",
+      "region": "Egypt",
+      "summary": "The polytheistic religion of ancient Egypt, closely tied to kingship, cosmic order and the afterlife."
+    },
+    {
+      "id": "canaanite-religion",
+      "name": "Canaanite religion",
+      "branch": "history/canaanite-religion",
+      "region": "Levant",
+      "summary": "The religions of Bronze and Iron Age Canaan and Syria, known especially from the Ugaritic texts."
+    },
+    {
+      "id": "phoenician-religion",
+      "name": "Phoenician religion",
+      "branch": "history/phoenician-religion",
+      "region": "Levant and Mediterranean",
+      "summary": "The city cults of the Phoenician coast, a regional continuation of Canaanite religion."
+    },
+    {
+      "id": "indo-iranian-religion",
+      "name": "Ancient Indo-Iranian religion",
+      "branch": "history/indo-iranian-religion",
+      "region": "Iranian plateau and Central Asia",
+      "summary": "Reconstructed religious traditions of Indo-Iranian speakers, ancestral in part to early Iranian religion."
+    },
+    {
+      "id": "zoroastrianism",
+      "name": "Zoroastrianism",
+      "branch": "history/zoroastrianism",
+      "region": "Iran",
+      "summary": "The Iranian religion associated with Zarathustra, centred on Ahura Mazda and the struggle between truth and falsehood."
+    },
+    {
+      "id": "arabian-religion",
+      "name": "Pre-Islamic Arabian religion",
+      "branch": "history/arabian-religion",
+      "region": "Arabia",
+      "summary": "The diverse polytheistic, astral and local cults of Arabia before and during the rise of Islam."
+    },
+    {
+      "id": "israelite-religion",
+      "name": "Ancient Israelite religion",
+      "branch": "history/israelite-religion",
+      "region": "Levant",
+      "summary": "The religion of ancient Israel and Judah, which developed within a Canaanite cultural setting toward the exclusive worship of Yahweh."
+    },
+    {
+      "id": "judaism",
+      "name": "Judaism (Second Temple)",
+      "branch": "history/judaism",
+      "region": "Judea and diaspora",
+      "summary": "The religion of Judah and the Jewish diaspora from the Babylonian exile through the Second Temple period."
+    },
+    {
+      "id": "samaritanism",
+      "name": "Samaritanism",
+      "branch": "history/samaritanism",
+      "region": "Samaria",
+      "summary": "The Israelite tradition centred on the Torah and Mount Gerizim. The date and manner of its separation from Judaism are disputed."
+    },
+    {
+      "id": "rabbinic-judaism",
+      "name": "Rabbinic Judaism",
+      "branch": "history/rabbinic-judaism",
+      "region": "Judea, Galilee and Babylonia",
+      "summary": "The form of Judaism shaped by the rabbis after 70 CE, based on the Torah and the oral tradition recorded in the Mishnah and Talmud."
+    },
+    {
+      "id": "karaite-judaism",
+      "name": "Karaite Judaism",
+      "branch": "history/karaite-judaism",
+      "region": "Iraq, Levant and Eastern Europe",
+      "summary": "A Jewish movement that treats the Hebrew Bible as the sole binding source of law and rejects the rabbinic oral tradition."
+    },
+    {
+      "id": "hasidic-judaism",
+      "name": "Hasidic Judaism",
+      "branch": "history/hasidic-judaism",
+      "region": "Eastern Europe",
+      "summary": "A mystical revival movement within traditional Judaism that began in the 18th century."
+    },
+    {
+      "id": "reform-judaism",
+      "name": "Reform Judaism",
+      "branch": "history/reform-judaism",
+      "region": "Germany and diaspora",
+      "summary": "A modern Jewish movement that began in early 19th-century Germany and adapted worship and practice to contemporary life."
+    },
+    {
+      "id": "conservative-judaism",
+      "name": "Conservative Judaism",
+      "branch": "history/conservative-judaism",
+      "region": "Central Europe and North America",
+      "summary": "A modern Jewish movement, rooted in the positive-historical school, between Reform and Orthodoxy."
+    },
+    {
+      "id": "orthodox-judaism",
+      "name": "Orthodox Judaism",
+      "branch": "history/orthodox-judaism",
+      "region": "Europe and diaspora",
+      "summary": "Traditional Judaism as it defined itself in response to Reform and emancipation in the 19th century."
+    },
+    {
+      "id": "christianity",
+      "name": "Christianity",
+      "branch": "history/christianity",
+      "region": "Judea and Roman Empire",
+      "summary": "The religion centred on Jesus of Nazareth, emerging from Second Temple Judaism in the 1st century CE."
+    },
+    {
+      "id": "church-of-the-east",
+      "name": "Church of the East",
+      "branch": "history/church-of-the-east",
+      "region": "Mesopotamia and Asia",
+      "summary": "The East Syriac church of the Sasanian Empire, later spread across Asia. Often labelled Nestorian, a label its members reject."
+    },
+    {
+      "id": "oriental-orthodoxy",
+      "name": "Oriental Orthodox Churches",
+      "branch": "history/oriental-orthodoxy",
+      "region": "Egypt, Syria, Armenia and Ethiopia",
+      "summary": "The churches that did not accept the Council of Chalcedon (451), including the Coptic, Syriac, Armenian, Ethiopian and Eritrean churches."
+    },
+    {
+      "id": "eastern-orthodoxy",
+      "name": "Eastern Orthodox Church",
+      "branch": "history/eastern-orthodoxy",
+      "region": "Byzantine world and Eastern Europe",
+      "summary": "The communion of churches historically centred on Constantinople."
+    },
+    {
+      "id": "roman-catholic",
+      "name": "Roman Catholic Church",
+      "branch": "history/roman-catholic",
+      "region": "Western and worldwide",
+      "summary": "The church historically centred on the bishop of Rome."
+    },
+    {
+      "id": "lutheranism",
+      "name": "Lutheranism",
+      "branch": "history/lutheranism",
+      "region": "Germany and Northern Europe",
+      "summary": "The Protestant tradition that grew from Martin Luther's reform movement."
+    },
+    {
+      "id": "reformed-christianity",
+      "name": "Reformed Christianity",
+      "branch": "history/reformed-christianity",
+      "region": "Switzerland and Europe",
+      "summary": "The Protestant tradition associated with Zwingli, Calvin and the Reformed confessions."
+    },
+    {
+      "id": "anglicanism",
+      "name": "Anglicanism",
+      "branch": "history/anglicanism",
+      "region": "England and worldwide",
+      "summary": "The tradition of the Church of England and the churches in communion with it."
+    },
+    {
+      "id": "anabaptism",
+      "name": "Anabaptism",
+      "branch": "history/anabaptism",
+      "region": "Switzerland, Germany and Low Countries",
+      "summary": "The Radical Reformation movement that practised baptism of believers only."
+    },
+    {
+      "id": "manichaeism",
+      "name": "Manichaeism",
+      "branch": "history/manichaeism",
+      "region": "Mesopotamia, Roman Empire and Asia",
+      "summary": "A dualist religion founded by Mani in the 3rd century CE, drawing on Jewish-Christian, Zoroastrian and Buddhist elements."
+    },
+    {
+      "id": "islam",
+      "name": "Early Islam",
+      "branch": "history/islam",
+      "region": "Arabia",
+      "summary": "The monotheistic religion proclaimed by Muhammad in 7th-century Arabia."
+    },
+    {
+      "id": "sunni-islam",
+      "name": "Sunni Islam",
+      "branch": "history/sunni-islam",
+      "region": "Worldwide",
+      "summary": "The largest branch of Islam, which recognises the first four caliphs and relies on the Sunnah and consensus of the community."
+    },
+    {
+      "id": "shia-islam",
+      "name": "Shia Islam",
+      "branch": "history/shia-islam",
+      "region": "Iraq, Iran and worldwide",
+      "summary": "The branch of Islam that holds that leadership passed to Ali and his descendants, the Imams."
+    },
+    {
+      "id": "ibadi-islam",
+      "name": "Ibadi Islam",
+      "branch": "history/ibadi-islam",
+      "region": "Oman and North Africa",
+      "summary": "A branch of Islam that emerged from the moderate wing of the early Kharijite movement."
+    },
+    {
+      "id": "sufism",
+      "name": "Sufism",
+      "branch": "history/sufism",
+      "region": "Islamic world",
+      "summary": "The mystical dimension of Islam, organised later into orders. It is a tradition within Islam rather than a separate sect."
+    },
+    {
+      "id": "druze",
+      "name": "Druze faith",
+      "branch": "history/druze",
+      "region": "Levant",
+      "summary": "A closed religious community that emerged from Isma'ili Shi'ism in 11th-century Egypt."
+    },
+    {
+      "id": "bahai-faith",
+      "name": "Baha'i Faith",
+      "branch": "history/bahai-faith",
+      "region": "Iran and worldwide",
+      "summary": "A religion founded by Baha'u'llah, growing out of the Babi movement within 19th-century Shi'i Islam."
+    }
+  ],
+  "events": [
+    {
+      "id": "animism-root",
+      "tradition": "animism",
+      "title": "Animism as the simplified starting point",
+      "date": {
+        "display": "before c. 50,000 BCE (speculative)",
+        "start": -100000,
+        "end": -50000,
+        "precision": "speculative"
+      },
+      "parents": [],
+      "description": "The tree starts from animism, following the inspiration graphic. This is a simplified modelling choice, not a historical claim that every religion descends from one original animism. Animism is a 19th-century scholarly term. The earliest archaeological hints of symbolic or ritual behaviour, such as Middle Palaeolithic burials, are much later than 100,000 BCE and are interpreted in different ways.",
+      "sources": [
+        {
+          "title": "Encyclopaedia Britannica, Animism",
+          "url": "https://www.britannica.com/topic/animism"
+        },
+        {
+          "title": "E. B. Tylor, Primitive Culture (1871), chapter on animism",
+          "url": "https://en.wikisource.org/wiki/Primitive_Culture/Chapter_11"
+        },
+        {
+          "title": "Encyclopaedia Britannica, Prehistoric religion",
+          "url": "https://www.britannica.com/topic/prehistoric-religion"
+        }
+      ],
+      "disputed": true,
+      "disputeNote": "Whether burials and other early finds show religious belief is debated, and no date can be given for a beginning of religion."
+    },
+    {
+      "id": "near-east-mortuary",
+      "tradition": "prehistoric-near-east",
+      "title": "Natufian mortuary and ritual practices in the Levant",
+      "date": {
+        "display": "c. 12,500-9500 BCE",
+        "start": -12500,
+        "end": -9500,
+        "precision": "range"
+      },
+      "parents": [
+        "animism-root"
+      ],
+      "description": "Natufian communities in the Levant buried their dead with ornaments and grave goods. A burial at Hilazon Tachtit, about 12,000 years old, has been interpreted as the grave of a shaman. Such readings are plausible but not certain.",
+      "sources": [
+        {
+          "title": "PNAS, A 12,000-year-old Shaman burial from the southern Levant (2008)",
+          "url": "https://www.pnas.org/doi/10.1073/pnas.0806030105"
+        },
+        {
+          "title": "Encyclopaedia Britannica, Prehistoric religion",
+          "url": "https://www.britannica.com/topic/prehistoric-religion"
+        }
+      ],
+      "disputed": false
+    },
+    {
+      "id": "gobekli-tepe",
+      "tradition": "prehistoric-near-east",
+      "title": "Monumental ritual enclosures at Gobekli Tepe",
+      "date": {
+        "display": "c. 9500-8000 BCE",
+        "start": -9500,
+        "end": -8000,
+        "precision": "range"
+      },
+      "parents": [
+        "near-east-mortuary"
+      ],
+      "description": "Hunter-gatherers built circular enclosures of carved T-shaped pillars at Gobekli Tepe in southeastern Anatolia. Most experts interpret the site as a place of ritual importance, though its exact meaning is unknown.",
+      "sources": [
+        {
+          "title": "Encyclopaedia Britannica, Gobekli Tepe",
+          "url": "https://www.britannica.com/place/Gobekli-Tepe"
+        }
+      ],
+      "disputed": false
+    },
+    {
+      "id": "uruk-temples",
+      "tradition": "mesopotamian-religion",
+      "title": "Temple institutions of the Uruk period",
+      "date": {
+        "display": "c. 4000-3100 BCE",
+        "start": -4000,
+        "end": -3100,
+        "precision": "range"
+      },
+      "parents": [
+        "gobekli-tepe"
+      ],
+      "description": "In southern Mesopotamia, large temple complexes and the earliest writing appear in the Uruk period. Religion organised the city, and each major god was linked to a city and its temple.",
+      "sources": [
+        {
+          "title": "Encyclopaedia Britannica, Mesopotamian religion",
+          "url": "https://www.britannica.com/topic/Mesopotamian-religion"
+        }
+      ],
+      "disputed": false,
+      "simplified": "Descent from prehistoric Levantine ritual is a simplification; Mesopotamian religion developed locally."
+    },
+    {
+      "id": "sumerian-pantheon",
+      "tradition": "mesopotamian-religion",
+      "title": "City gods and written god lists in Early Dynastic Sumer",
+      "date": {
+        "display": "c. 2600-2350 BCE",
+        "start": -2600,
+        "end": -2350,
+        "precision": "range"
+      },
+      "parents": [
+        "uruk-temples"
+      ],
+      "description": "Early Dynastic texts list gods such as An, Enlil, Enki and Inanna. The pantheon was imagined as an assembly, with each deity responsible for a city or a domain of nature.",
+      "sources": [
+        {
+          "title": "Encyclopaedia Britannica, Mesopotamian religion",
+          "url": "https://www.britannica.com/topic/Mesopotamian-religion"
+        }
+      ],
+      "disputed": false
+    },
+    {
+      "id": "marduk-babylon",
+      "tradition": "mesopotamian-religion",
+      "title": "Rise of Babylon and of Marduk",
+      "date": {
+        "display": "c. 18th century BCE",
+        "start": -1800,
+        "end": -1700,
+        "precision": "approximate"
+      },
+      "parents": [
+        "sumerian-pantheon"
+      ],
+      "description": "As Babylon became the leading power under Hammurabi, its city god Marduk rose in the pantheon. The epic Enuma Elish later celebrated Marduk's supremacy; its date of composition is debated.",
+      "sources": [
+        {
+          "title": "Encyclopaedia Britannica, Mesopotamian religion",
+          "url": "https://www.britannica.com/topic/Mesopotamian-religion"
+        }
+      ],
+      "disputed": false
+    },
+    {
+      "id": "egyptian-early-dynastic",
+      "tradition": "egyptian-religion",
+      "title": "Royal cult and gods of Early Dynastic Egypt",
+      "date": {
+        "display": "c. 3100-2700 BCE",
+        "start": -3100,
+        "end": -2700,
+        "precision": "range"
+      },
+      "parents": [
+        "gobekli-tepe"
+      ],
+      "description": "With the unification of Egypt, kingship became the link between humans and the gods. Early royal tombs and cult objects show gods such as Horus already central to royal ideology.",
+      "sources": [
+        {
+          "title": "Encyclopaedia Britannica, Ancient Egyptian religion",
+          "url": "https://www.britannica.com/topic/ancient-Egyptian-religion"
+        }
+      ],
+      "disputed": false,
+      "simplified": "Placing Egyptian religion under the Near Eastern prehistoric branch is a simplification for a single-root tree; Egyptian religion developed in the Nile valley."
+    },
+    {
+      "id": "pyramid-texts",
+      "tradition": "egyptian-religion",
+      "title": "Pyramid Texts and the royal afterlife",
+      "date": {
+        "display": "c. 2400-2300 BCE",
+        "start": -2400,
+        "end": -2300,
+        "precision": "approximate"
+      },
+      "parents": [
+        "egyptian-early-dynastic"
+      ],
+      "description": "The oldest Pyramid Texts, spells to help the dead king reach the afterlife, were carved in royal pyramids of the late Old Kingdom. They are among the oldest religious writings known.",
+      "sources": [
+        {
+          "title": "Encyclopaedia Britannica, Ancient Egyptian religion",
+          "url": "https://www.britannica.com/topic/ancient-Egyptian-religion"
+        }
+      ],
+      "disputed": false
+    },
+    {
+      "id": "atenism",
+      "tradition": "egyptian-religion",
+      "title": "Akhenaten's worship of the Aten",
+      "date": {
+        "display": "c. 1353-1336 BCE",
+        "start": -1353,
+        "end": -1336,
+        "precision": "approximate"
+      },
+      "parents": [
+        "pyramid-texts"
+      ],
+      "description": "Akhenaten promoted the worship of the Aten, the sun disc, above other gods and moved the capital to Akhetaten. The change was reversed soon after his death. Claims that Atenism directly shaped Israelite monotheism are speculative.",
+      "sources": [
+        {
+          "title": "Encyclopaedia Britannica, Akhenaten: religion of the Aton",
+          "url": "https://www.britannica.com/biography/Akhenaten/Religion-of-the-Aton"
+        }
+      ],
+      "disputed": true,
+      "disputeNote": "Whether Atenism was true monotheism, and whether it influenced Israel, is debated."
+    },
+    {
+      "id": "canaanite-bronze-age",
+      "tradition": "canaanite-religion",
+      "title": "Canaanite city cults of the Bronze Age",
+      "date": {
+        "display": "c. 2000-1500 BCE",
+        "start": -2000,
+        "end": -1500,
+        "precision": "approximate"
+      },
+      "parents": [
+        "gobekli-tepe"
+      ],
+      "description": "Canaanite cities worshipped gods such as El, Baal and Asherah. The inspiration graphic places Canaanite polytheism at 3000 BCE; the best textual evidence, from Ugarit, is much later, so this date is only approximate.",
+      "sources": [
+        {
+          "title": "Encyclopaedia Britannica, Canaanite religion",
+          "url": "https://www.britannica.com/topic/Canaanite-religion"
+        }
+      ],
+      "disputed": false
+    },
+    {
+      "id": "ugaritic-texts",
+      "tradition": "canaanite-religion",
+      "title": "Ugaritic myths of Baal and El written down",
+      "date": {
+        "display": "c. 1400-1200 BCE",
+        "start": -1400,
+        "end": -1200,
+        "precision": "range"
+      },
+      "parents": [
+        "canaanite-bronze-age"
+      ],
+      "description": "Clay tablets from Ugarit preserve myths of Baal, El and other deities. They are the main source for Canaanite religion and show close parallels with later biblical poetry.",
+      "sources": [
+        {
+          "title": "Encyclopaedia Britannica, Canaanite religion",
+          "url": "https://www.britannica.com/topic/Canaanite-religion"
+        }
+      ],
+      "disputed": false
+    },
+    {
+      "id": "phoenician-city-cults",
+      "tradition": "phoenician-religion",
+      "title": "Phoenician city cults of Tyre, Sidon and Byblos",
+      "date": {
+        "display": "c. 1200-1000 BCE",
+        "start": -1200,
+        "end": -1000,
+        "precision": "approximate"
+      },
+      "parents": [
+        "ugaritic-texts"
+      ],
+      "description": "After the Late Bronze Age collapse, the coastal cities of Phoenicia continued Canaanite religion in local forms, such as the cult of Melqart at Tyre, and carried it across the Mediterranean.",
+      "sources": [
+        {
+          "title": "Encyclopaedia Britannica, Phoenicia",
+          "url": "https://www.britannica.com/place/Phoenicia"
+        },
+        {
+          "title": "Encyclopaedia Britannica, Canaanite religion",
+          "url": "https://www.britannica.com/topic/Canaanite-religion"
+        }
+      ],
+      "disputed": false
+    },
+    {
+      "id": "indo-iranian",
+      "tradition": "indo-iranian-religion",
+      "title": "Shared Indo-Iranian religious heritage",
+      "date": {
+        "display": "c. 2000-1500 BCE (reconstructed)",
+        "start": -2000,
+        "end": -1500,
+        "precision": "speculative"
+      },
+      "parents": [
+        "gobekli-tepe"
+      ],
+      "description": "Linguistic comparison of the Rigveda and the Avesta points to a shared Indo-Iranian religious heritage, with deities, ritual fire and the sacred drink. It is reconstructed rather than directly documented. The inspiration graphic dates Indo-Iranian polytheism to 5500 BCE, earlier than most reconstructions.",
+      "sources": [
+        {
+          "title": "Encyclopaedia Britannica, Zoroastrianism",
+          "url": "https://www.britannica.com/topic/Zoroastrianism"
+        }
+      ],
+      "disputed": true,
+      "disputeNote": "Dates for Indo-Iranian speakers and their religion are reconstructed from language and archaeology and vary widely."
+    },
+    {
+      "id": "zarathustra",
+      "tradition": "zoroastrianism",
+      "title": "Teachings of Zarathustra",
+      "date": {
+        "display": "between c. 1500 and 600 BCE (disputed)",
+        "start": -1500,
+        "end": -600,
+        "precision": "disputed"
+      },
+      "parents": [
+        "indo-iranian"
+      ],
+      "description": "Zarathustra, known to the Greeks as Zoroaster, taught the worship of Ahura Mazda and a moral struggle between truth and falsehood. His date is unknown: scholars place him anywhere from about 1500 to 600 BCE. The inspiration graphic gives 1100 BCE.",
+      "sources": [
+        {
+          "title": "Encyclopaedia Britannica, Why is the date of Zoroaster uncertain?",
+          "url": "https://www.britannica.com/topic/Why-is-the-date-of-Zoroaster-uncertain"
+        },
+        {
+          "title": "Encyclopaedia Britannica, Zoroastrianism",
+          "url": "https://www.britannica.com/topic/Zoroastrianism"
+        }
+      ],
+      "disputed": true,
+      "disputeNote": "No contemporary source dates Zarathustra; estimates span roughly nine centuries."
+    },
+    {
+      "id": "achaemenid-religion",
+      "tradition": "zoroastrianism",
+      "title": "Iranian religion under the Achaemenid Empire",
+      "date": {
+        "display": "c. 550-330 BCE",
+        "start": -550,
+        "end": -330,
+        "precision": "range"
+      },
+      "parents": [
+        "zarathustra"
+      ],
+      "description": "Achaemenid kings invoked Ahura Mazda in their inscriptions. How far their religion matched later Zoroastrianism is debated. Persian rule over Judea is one setting in which Iranian ideas may have reached Jewish thought.",
+      "sources": [
+        {
+          "title": "Encyclopaedia Britannica, Zoroastrianism",
+          "url": "https://www.britannica.com/topic/Zoroastrianism"
+        }
+      ],
+      "disputed": true,
+      "disputeNote": "The religious identity of the Achaemenid kings is debated."
+    },
+    {
+      "id": "arabian-polytheism",
+      "tradition": "arabian-religion",
+      "title": "Pre-Islamic Arabian cults",
+      "date": {
+        "display": "c. 1st millennium BCE onward (approximate)",
+        "start": -1000,
+        "end": -600,
+        "precision": "approximate"
+      },
+      "parents": [
+        "canaanite-bronze-age"
+      ],
+      "description": "Arabian communities worshipped local and astral deities at shrines, including the Kaaba at Mecca. Inscriptions show a variety of regional pantheons, alongside Jewish and Christian communities in Arabia.",
+      "sources": [
+        {
+          "title": "Encyclopaedia Britannica, Arabian religion",
+          "url": "https://www.britannica.com/topic/Arabian-religion"
+        }
+      ],
+      "disputed": false,
+      "simplified": "Linking Arabian religion to Canaanite religion is a simplification; the connection is cultural and regional rather than a documented descent."
+    },
+    {
+      "id": "israel-merneptah",
+      "tradition": "israelite-religion",
+      "title": "Israel named on the Merneptah Stele",
+      "date": {
+        "display": "c. 1208 BCE",
+        "start": -1208,
+        "end": -1208,
+        "precision": "approximate"
+      },
+      "parents": [
+        "ugaritic-texts"
+      ],
+      "description": "An Egyptian inscription of Pharaoh Merneptah mentions a people called Israel in Canaan. It is the earliest widely accepted mention of Israel outside the Bible and shows that Israel existed as a group by the late 13th century BCE.",
+      "sources": [
+        {
+          "title": "Merneptah Stele, overview",
+          "url": "https://en.wikipedia.org/wiki/Merneptah_Stele"
+        },
+        {
+          "title": "Encyclopaedia Britannica, Canaanite religion",
+          "url": "https://www.britannica.com/topic/Canaanite-religion"
+        }
+      ],
+      "disputed": false
+    },
+    {
+      "id": "israelite-yahwism",
+      "tradition": "israelite-religion",
+      "title": "Worship of Yahweh in Israel and Judah",
+      "date": {
+        "display": "c. 9th-8th century BCE",
+        "start": -900,
+        "end": -700,
+        "precision": "range"
+      },
+      "parents": [
+        "israel-merneptah"
+      ],
+      "description": "Inscriptions such as those from Kuntillet Ajrud mention Yahweh, and the Hebrew Bible describes a long contest between exclusive worship of Yahweh and other cults. Scholars debate how early exclusive Yahwism became dominant.",
+      "sources": [
+        {
+          "title": "Encyclopaedia Britannica, Judaism",
+          "url": "https://www.britannica.com/topic/Judaism"
+        },
+        {
+          "title": "Encyclopaedia Britannica, Canaanite religion",
+          "url": "https://www.britannica.com/topic/Canaanite-religion"
+        }
+      ],
+      "disputed": true,
+      "disputeNote": "The pace of the move from a Canaanite-style pantheon to exclusive Yahwism is debated."
+    },
+    {
+      "id": "josiah-reform",
+      "tradition": "israelite-religion",
+      "title": "Religious reform attributed to King Josiah",
+      "date": {
+        "display": "c. 622 BCE (traditional)",
+        "start": -622,
+        "end": -622,
+        "precision": "approximate"
+      },
+      "parents": [
+        "israelite-yahwism"
+      ],
+      "description": "According to 2 Kings 22-23, Josiah centralised worship in Jerusalem and removed other cults. The traditional date is 622 BCE. Historians debate how much of the account reflects events of his reign.",
+      "sources": [
+        {
+          "title": "Jewish Encyclopedia, Josiah",
+          "url": "https://www.jewishencyclopedia.com/articles/8798-josiah"
+        },
+        {
+          "title": "Encyclopaedia Britannica, Judaism",
+          "url": "https://www.britannica.com/topic/Judaism"
+        }
+      ],
+      "disputed": true,
+      "disputeNote": "The historicity and extent of Josiah's reform are debated."
+    },
+    {
+      "id": "jerusalem-destroyed",
+      "tradition": "judaism",
+      "title": "Babylonians destroy Jerusalem and the First Temple",
+      "date": {
+        "display": "587 or 586 BCE",
+        "start": -587,
+        "end": -586,
+        "precision": "range"
+      },
+      "parents": [
+        "josiah-reform"
+      ],
+      "description": "Nebuchadnezzar II destroyed Jerusalem and its temple, and part of the population of Judah was deported to Babylonia. The exile became a turning point in the development of Judaism.",
+      "sources": [
+        {
+          "title": "Encyclopaedia Britannica, Babylonian Captivity",
+          "url": "https://www.britannica.com/event/Babylonian-Captivity"
+        }
+      ],
+      "disputed": false
+    },
+    {
+      "id": "return-cyrus",
+      "tradition": "judaism",
+      "title": "Return from exile after Cyrus conquers Babylon",
+      "date": {
+        "display": "538 BCE onward",
+        "start": -538,
+        "end": -520,
+        "precision": "approximate"
+      },
+      "parents": [
+        "jerusalem-destroyed"
+      ],
+      "description": "After Cyrus the Great took Babylon in 539 BCE, Judean exiles were allowed to return. Biblical sources describe a decree permitting the rebuilding of the temple.",
+      "sources": [
+        {
+          "title": "Encyclopaedia Britannica, Babylonian Captivity",
+          "url": "https://www.britannica.com/event/Babylonian-Captivity"
+        }
+      ],
+      "disputed": false
+    },
+    {
+      "id": "second-temple",
+      "tradition": "judaism",
+      "title": "Second Temple completed in Jerusalem",
+      "date": {
+        "display": "c. 516 BCE",
+        "start": -516,
+        "end": -515,
+        "precision": "approximate"
+      },
+      "parents": [
+        "return-cyrus"
+      ],
+      "description": "The Second Temple was completed in the reign of Darius I, traditionally dated to 516 or 515 BCE. The Second Temple period shaped Jewish scripture, worship and identity.",
+      "sources": [
+        {
+          "title": "Encyclopaedia Britannica, Temple of Jerusalem",
+          "url": "https://www.britannica.com/topic/Temple-of-Jerusalem"
+        },
+        {
+          "title": "Encyclopaedia Britannica, Judaism",
+          "url": "https://www.britannica.com/topic/Judaism"
+        }
+      ],
+      "disputed": false
+    },
+    {
+      "id": "samaritan-emergence",
+      "tradition": "samaritanism",
+      "title": "Emergence of the Samaritan community",
+      "date": {
+        "display": "c. 5th-2nd century BCE (disputed)",
+        "start": -500,
+        "end": -200,
+        "precision": "disputed"
+      },
+      "parents": [
+        "second-temple"
+      ],
+      "description": "Samaritans regard themselves as Israelites who kept the worship of Yahweh at Mount Gerizim. Jewish tradition linked them to foreign settlers after the Assyrian conquest of 722 BCE. Archaeology dates the Gerizim temple to the Persian or Hellenistic period. When the two communities finally separated is disputed.",
+      "sources": [
+        {
+          "title": "Encyclopaedia Britannica, Samaritan",
+          "url": "https://www.britannica.com/topic/Samaritan"
+        },
+        {
+          "title": "Religions (MDPI), Theories of the Origin of the Samaritans, Then and Now (2019)",
+          "url": "https://www.mdpi.com/2077-1444/10/12/661"
+        }
+      ],
+      "disputed": true,
+      "disputeNote": "Proposed dates for the Samaritan-Jewish split range from the Assyrian period to the 2nd century BCE or later."
+    },
+    {
+      "id": "gerizim-destroyed",
+      "tradition": "samaritanism",
+      "title": "John Hyrcanus destroys the temple on Mount Gerizim",
+      "date": {
+        "display": "c. 112-110 BCE",
+        "start": -112,
+        "end": -110,
+        "precision": "approximate"
+      },
+      "parents": [
+        "samaritan-emergence"
+      ],
+      "description": "The Hasmonean ruler John Hyrcanus destroyed the Samaritan temple on Mount Gerizim. The mountain remained the holy place of the Samaritans.",
+      "sources": [
+        {
+          "title": "Encyclopaedia Britannica, Samaritan",
+          "url": "https://www.britannica.com/topic/Samaritan"
+        }
+      ],
+      "disputed": false
+    },
+    {
+      "id": "hellenistic-judaism",
+      "tradition": "judaism",
+      "title": "Hellenistic Judaism and the Greek translation of scripture",
+      "date": {
+        "display": "c. 3rd century BCE",
+        "start": -300,
+        "end": -200,
+        "precision": "approximate"
+      },
+      "parents": [
+        "second-temple"
+      ],
+      "description": "Under Hellenistic rule, Jewish communities, especially in Alexandria, adopted Greek language and culture. The Torah was translated into Greek, the core of the Septuagint.",
+      "sources": [
+        {
+          "title": "Encyclopaedia Britannica, Judaism",
+          "url": "https://www.britannica.com/topic/Judaism"
+        }
+      ],
+      "disputed": false
+    },
+    {
+      "id": "maccabean-revolt",
+      "tradition": "judaism",
+      "title": "Maccabean revolt and rededication of the Temple",
+      "date": {
+        "display": "167-164 BCE",
+        "start": -167,
+        "end": -164,
+        "precision": "range"
+      },
+      "parents": [
+        "hellenistic-judaism"
+      ],
+      "description": "Jewish rebels led by the Maccabees resisted the Seleucid king Antiochus IV, who had suppressed Jewish practice and desecrated the Temple. The rededication of the Temple is commemorated at Hanukkah.",
+      "sources": [
+        {
+          "title": "Encyclopaedia Britannica, Judaism",
+          "url": "https://www.britannica.com/topic/Judaism"
+        }
+      ],
+      "disputed": false
+    },
+    {
+      "id": "crucifixion",
+      "tradition": "christianity",
+      "title": "Crucifixion of Jesus of Nazareth",
+      "date": {
+        "display": "c. 30 or 33 CE",
+        "start": 30,
+        "end": 33,
+        "precision": "range"
+      },
+      "parents": [
+        "maccabean-revolt"
+      ],
+      "description": "Jesus, a Jewish preacher from Galilee, was crucified in Jerusalem under the Roman prefect Pontius Pilate. His followers proclaimed his resurrection, and the Jesus movement began within Second Temple Judaism.",
+      "sources": [
+        {
+          "title": "Encyclopaedia Britannica, Jesus",
+          "url": "https://www.britannica.com/biography/Jesus"
+        },
+        {
+          "title": "Encyclopaedia Britannica, Christianity",
+          "url": "https://www.britannica.com/topic/Christianity"
+        }
+      ],
+      "disputed": true,
+      "disputeNote": "The year of the crucifixion is usually placed in 30 or 33 CE."
+    },
+    {
+      "id": "paul-mission",
+      "tradition": "christianity",
+      "title": "Paul's missions and the inclusion of Gentiles",
+      "date": {
+        "display": "c. 48-60 CE",
+        "start": 48,
+        "end": 60,
+        "precision": "approximate"
+      },
+      "parents": [
+        "crucifixion"
+      ],
+      "description": "Paul and other missionaries spread the Jesus movement among Gentiles in the eastern Mediterranean. The question of whether Gentile followers had to observe Jewish law was a major early dispute.",
+      "sources": [
+        {
+          "title": "Encyclopaedia Britannica, Christianity",
+          "url": "https://www.britannica.com/topic/Christianity"
+        }
+      ],
+      "disputed": false
+    },
+    {
+      "id": "temple-destroyed-70",
+      "tradition": "judaism",
+      "title": "Romans destroy the Second Temple",
+      "date": {
+        "display": "70 CE",
+        "start": 70,
+        "end": 70,
+        "precision": "exact"
+      },
+      "parents": [
+        "maccabean-revolt"
+      ],
+      "description": "During the First Jewish-Roman War, Roman forces destroyed the Second Temple. The end of temple sacrifice reshaped Jewish religious life.",
+      "sources": [
+        {
+          "title": "Encyclopaedia Britannica, Judaism",
+          "url": "https://www.britannica.com/topic/Judaism"
+        },
+        {
+          "title": "Encyclopaedia Britannica, Temple of Jerusalem",
+          "url": "https://www.britannica.com/topic/Temple-of-Jerusalem"
+        }
+      ],
+      "disputed": false
+    },
+    {
+      "id": "yavneh",
+      "tradition": "rabbinic-judaism",
+      "title": "Rabbinic centre at Yavneh",
+      "date": {
+        "display": "c. 70-132 CE",
+        "start": 70,
+        "end": 132,
+        "precision": "range"
+      },
+      "parents": [
+        "temple-destroyed-70"
+      ],
+      "description": "After 70 CE, rabbinic sages gathered at Yavneh (Jamnia). Later tradition made Yavneh the birthplace of rabbinic Judaism, but the idea of a formal Council of Jamnia that fixed the biblical canon is now widely regarded as a modern construct.",
+      "sources": [
+        {
+          "title": "Encyclopaedia Britannica, Judaism: the age of the tannaim",
+          "url": "https://www.britannica.com/topic/Judaism"
+        },
+        {
+          "title": "Encyclopaedia Britannica, Judaism",
+          "url": "https://www.britannica.com/topic/Judaism"
+        }
+      ],
+      "disputed": true,
+      "disputeNote": "The Council of Jamnia is largely considered a scholarly myth; the rabbinic movement developed gradually."
+    },
+    {
+      "id": "mishnah",
+      "tradition": "rabbinic-judaism",
+      "title": "Mishnah compiled",
+      "date": {
+        "display": "c. 200 CE",
+        "start": 200,
+        "end": 220,
+        "precision": "approximate"
+      },
+      "parents": [
+        "yavneh"
+      ],
+      "description": "Rabbi Judah ha-Nasi and his circle compiled the Mishnah, the first major written collection of rabbinic oral law.",
+      "sources": [
+        {
+          "title": "Encyclopaedia Britannica, Mishna",
+          "url": "https://www.britannica.com/topic/Mishna"
+        }
+      ],
+      "disputed": false
+    },
+    {
+      "id": "babylonian-talmud",
+      "tradition": "rabbinic-judaism",
+      "title": "Babylonian Talmud takes shape",
+      "date": {
+        "display": "c. 500-700 CE",
+        "start": 500,
+        "end": 700,
+        "precision": "range"
+      },
+      "parents": [
+        "mishnah"
+      ],
+      "description": "Rabbinic academies in Babylonia developed the commentary on the Mishnah that became the Babylonian Talmud, the central text of rabbinic Judaism. Its final editing continued over generations.",
+      "sources": [
+        {
+          "title": "Encyclopaedia Britannica, Talmud and Midrash",
+          "url": "https://www.britannica.com/topic/Talmud"
+        }
+      ],
+      "disputed": false
+    },
+    {
+      "id": "zohar",
+      "tradition": "rabbinic-judaism",
+      "title": "Zohar circulates in Spain",
+      "date": {
+        "display": "c. 1280-1290 CE",
+        "start": 1280,
+        "end": 1290,
+        "precision": "approximate"
+      },
+      "parents": [
+        "babylonian-talmud"
+      ],
+      "description": "The Zohar, the central work of Kabbalah, appeared in Castile and was attributed to the ancient sage Shimon bar Yochai. Scholars generally link its composition to Moses de Leon and his circle.",
+      "sources": [
+        {
+          "title": "Encyclopaedia Britannica, Moses de Leon",
+          "url": "https://www.britannica.com/biography/Moses-de-Leon"
+        }
+      ],
+      "disputed": true,
+      "disputeNote": "Traditional attribution to Shimon bar Yochai differs from the scholarly view that the Zohar was composed in 13th-century Spain."
+    },
+    {
+      "id": "karaite-emergence",
+      "tradition": "karaite-judaism",
+      "title": "Karaite movement emerges",
+      "date": {
+        "display": "c. 8th-9th century CE",
+        "start": 760,
+        "end": 900,
+        "precision": "range"
+      },
+      "parents": [
+        "babylonian-talmud"
+      ],
+      "description": "Karaite Judaism rejected the authority of the rabbinic oral law and relied on the Hebrew Bible. Anan ben David in 8th-century Babylonia is traditionally seen as a forerunner, but the Karaite movement took shape mainly in the 9th century.",
+      "sources": [
+        {
+          "title": "Encyclopaedia Britannica, Karaism",
+          "url": "https://www.britannica.com/topic/Karaism"
+        }
+      ],
+      "disputed": true,
+      "disputeNote": "The role of Anan ben David as founder of Karaism is debated."
+    },
+    {
+      "id": "hasidism",
+      "tradition": "hasidic-judaism",
+      "title": "Hasidic movement begins",
+      "date": {
+        "display": "c. 1740-1760 CE",
+        "start": 1740,
+        "end": 1760,
+        "precision": "approximate"
+      },
+      "parents": [
+        "zohar"
+      ],
+      "description": "Israel ben Eliezer, the Baal Shem Tov, gathered followers in Podolia and Volhynia. Hasidism emphasised joyful worship, prayer and the leadership of charismatic rebbes, and spread widely in Eastern Europe.",
+      "sources": [
+        {
+          "title": "YIVO Encyclopedia, Ba'al Shem Tov",
+          "url": "https://encyclopedia.yivo.org/article.aspx/Baal_Shem_Tov"
+        }
+      ],
+      "disputed": false
+    },
+    {
+      "id": "reform-judaism-hamburg",
+      "tradition": "reform-judaism",
+      "title": "Hamburg Temple opens",
+      "date": {
+        "display": "1818 CE",
+        "start": 1818,
+        "end": 1818,
+        "precision": "exact"
+      },
+      "parents": [
+        "zohar"
+      ],
+      "description": "The Hamburg Temple introduced reforms to synagogue worship, including vernacular prayers and organ music. It became an early centre of Reform Judaism.",
+      "sources": [
+        {
+          "title": "Hamburg Temple, overview",
+          "url": "https://en.wikipedia.org/wiki/Hamburg_Temple"
+        },
+        {
+          "title": "Encyclopaedia Britannica, Reform Judaism",
+          "url": "https://www.britannica.com/topic/Reform-Judaism"
+        }
+      ],
+      "disputed": false
+    },
+    {
+      "id": "conservative-frankel",
+      "tradition": "conservative-judaism",
+      "title": "Positive-historical school of Zacharias Frankel",
+      "date": {
+        "display": "1845-1854 CE",
+        "start": 1845,
+        "end": 1854,
+        "precision": "range"
+      },
+      "parents": [
+        "reform-judaism-hamburg"
+      ],
+      "description": "Zacharias Frankel left the Reform rabbinical conference of 1845 and promoted a positive-historical approach that valued tradition and gradual change. This school became a foundation of Conservative Judaism, later institutionalised in the United States.",
+      "sources": [
+        {
+          "title": "Encyclopaedia Britannica, Zacharias Frankel",
+          "url": "https://www.britannica.com/biography/Zacharias-Frankel"
+        }
+      ],
+      "disputed": false
+    },
+    {
+      "id": "orthodox-judaism",
+      "tradition": "orthodox-judaism",
+      "title": "Orthodox Judaism defines itself",
+      "date": {
+        "display": "c. 1800-1850 CE",
+        "start": 1800,
+        "end": 1850,
+        "precision": "range"
+      },
+      "parents": [
+        "zohar"
+      ],
+      "description": "In response to Reform and emancipation, traditionalist rabbis defended inherited law and practice. Samson Raphael Hirsch later articulated a modern Orthodoxy. Orthodox became a label for traditional Judaism in the 19th century.",
+      "sources": [
+        {
+          "title": "Encyclopaedia Britannica, Orthodox Judaism",
+          "url": "https://www.britannica.com/topic/Orthodox-Judaism"
+        }
+      ],
+      "disputed": false
+    },
+    {
+      "id": "milan",
+      "tradition": "christianity",
+      "title": "Edict of Milan and toleration of Christianity",
+      "date": {
+        "display": "313 CE",
+        "start": 313,
+        "end": 313,
+        "precision": "exact"
+      },
+      "parents": [
+        "paul-mission"
+      ],
+      "description": "Constantine and Licinius agreed to tolerate Christianity and restore confiscated property. Christianity moved from a persecuted minority toward imperial favour.",
+      "sources": [
+        {
+          "title": "Encyclopaedia Britannica, Edict of Milan",
+          "url": "https://www.britannica.com/topic/Edict-of-Milan"
+        }
+      ],
+      "disputed": false
+    },
+    {
+      "id": "nicaea",
+      "tradition": "christianity",
+      "title": "First Council of Nicaea",
+      "date": {
+        "display": "325 CE",
+        "start": 325,
+        "end": 325,
+        "precision": "exact"
+      },
+      "parents": [
+        "milan"
+      ],
+      "description": "Constantine convened bishops at Nicaea to address the Arian controversy and the date of Easter. The council affirmed that the Son is of one substance with the Father.",
+      "sources": [
+        {
+          "title": "Encyclopaedia Britannica, First Council of Nicaea (325)",
+          "url": "https://www.britannica.com/event/First-Council-of-Nicaea-325"
+        }
+      ],
+      "disputed": false
+    },
+    {
+      "id": "ephesus",
+      "tradition": "church-of-the-east",
+      "title": "Council of Ephesus and the East Syriac church",
+      "date": {
+        "display": "431 CE",
+        "start": 431,
+        "end": 431,
+        "precision": "exact"
+      },
+      "parents": [
+        "nicaea"
+      ],
+      "description": "The Council of Ephesus condemned Nestorius. The church in the Sasanian Empire, later called the Church of the East, followed a different theological tradition and became independent of the imperial church. The separation was gradual.",
+      "sources": [
+        {
+          "title": "Council of Ephesus, overview",
+          "url": "https://en.wikipedia.org/wiki/Council_of_Ephesus"
+        },
+        {
+          "title": "Church of the East, overview",
+          "url": "https://en.wikipedia.org/wiki/Church_of_the_East"
+        }
+      ],
+      "disputed": true,
+      "disputeNote": "The label Nestorian is disputed, and the separation developed over the 5th century rather than at a single moment."
+    },
+    {
+      "id": "chalcedon",
+      "tradition": "oriental-orthodoxy",
+      "title": "Council of Chalcedon and the non-Chalcedonian churches",
+      "date": {
+        "display": "451 CE",
+        "start": 451,
+        "end": 451,
+        "precision": "exact"
+      },
+      "parents": [
+        "nicaea"
+      ],
+      "description": "The Council of Chalcedon defined Christ as one person in two natures. Churches in Egypt, Syria and Armenia rejected this definition and became the Oriental Orthodox churches.",
+      "sources": [
+        {
+          "title": "Encyclopaedia Britannica, Council of Chalcedon",
+          "url": "https://www.britannica.com/event/Council-of-Chalcedon"
+        },
+        {
+          "title": "Encyclopaedia Britannica, Oriental Orthodoxy",
+          "url": "https://www.britannica.com/topic/Oriental-Orthodox-church"
+        }
+      ],
+      "disputed": false
+    },
+    {
+      "id": "schism-1054",
+      "tradition": "christianity",
+      "title": "East-West Schism",
+      "date": {
+        "display": "1054 CE (symbolic date)",
+        "start": 1054,
+        "end": 1054,
+        "precision": "approximate"
+      },
+      "parents": [
+        "nicaea"
+      ],
+      "description": "Mutual excommunications in 1054 between envoys of Rome and the patriarch of Constantinople became the symbolic date of the split between the Latin and Greek churches. The estrangement was gradual, and later events such as the Fourth Crusade in 1204 deepened it.",
+      "sources": [
+        {
+          "title": "Encyclopaedia Britannica, Christianity: the Schism of 1054",
+          "url": "https://www.britannica.com/topic/Christianity/The-Schism-of-1054"
+        }
+      ],
+      "disputed": true,
+      "disputeNote": "1054 is a conventional date; the separation was a long process."
+    },
+    {
+      "id": "eastern-orthodox-1054",
+      "tradition": "eastern-orthodoxy",
+      "title": "Eastern Orthodox Church after the schism",
+      "date": {
+        "display": "1054 CE",
+        "start": 1054,
+        "end": 1054,
+        "precision": "approximate"
+      },
+      "parents": [
+        "schism-1054"
+      ],
+      "description": "The churches in communion with Constantinople continued the Byzantine tradition, later spreading among Slavic peoples.",
+      "sources": [
+        {
+          "title": "Encyclopaedia Britannica, Christianity: the Schism of 1054",
+          "url": "https://www.britannica.com/topic/Christianity/The-Schism-of-1054"
+        }
+      ],
+      "disputed": false
+    },
+    {
+      "id": "roman-catholic-1054",
+      "tradition": "roman-catholic",
+      "title": "Latin Church after the schism",
+      "date": {
+        "display": "1054 CE",
+        "start": 1054,
+        "end": 1054,
+        "precision": "approximate"
+      },
+      "parents": [
+        "schism-1054"
+      ],
+      "description": "The Latin Church under the bishop of Rome developed its own institutions, law and theology in medieval western Europe.",
+      "sources": [
+        {
+          "title": "Encyclopaedia Britannica, Christianity: the Schism of 1054",
+          "url": "https://www.britannica.com/topic/Christianity/The-Schism-of-1054"
+        }
+      ],
+      "disputed": false
+    },
+    {
+      "id": "luther-theses",
+      "tradition": "lutheranism",
+      "title": "Martin Luther's Ninety-five Theses",
+      "date": {
+        "display": "1517 CE",
+        "start": 1517,
+        "end": 1517,
+        "precision": "exact"
+      },
+      "parents": [
+        "roman-catholic-1054"
+      ],
+      "description": "Luther circulated theses criticising the sale of indulgences. The dispute grew into the Reformation and the Lutheran tradition.",
+      "sources": [
+        {
+          "title": "Encyclopaedia Britannica, Ninety-five Theses",
+          "url": "https://www.britannica.com/event/Ninety-five-Theses"
+        }
+      ],
+      "disputed": false
+    },
+    {
+      "id": "augsburg-confession",
+      "tradition": "lutheranism",
+      "title": "Augsburg Confession",
+      "date": {
+        "display": "1530 CE",
+        "start": 1530,
+        "end": 1530,
+        "precision": "exact"
+      },
+      "parents": [
+        "luther-theses"
+      ],
+      "description": "Lutheran princes and theologians presented the Augsburg Confession to Emperor Charles V. It became the basic Lutheran statement of faith.",
+      "sources": [
+        {
+          "title": "Encyclopaedia Britannica, Ninety-five Theses",
+          "url": "https://www.britannica.com/event/Ninety-five-Theses"
+        }
+      ],
+      "disputed": false
+    },
+    {
+      "id": "anabaptist-zurich",
+      "tradition": "anabaptism",
+      "title": "First believers' baptisms in Zurich",
+      "date": {
+        "display": "1525 CE",
+        "start": 1525,
+        "end": 1525,
+        "precision": "exact"
+      },
+      "parents": [
+        "roman-catholic-1054"
+      ],
+      "description": "In Zurich, Conrad Grebel and others baptised adult believers, breaking with Zwingli and the city authorities. Anabaptists rejected infant baptism and were persecuted by Catholics and other Protestants.",
+      "sources": [
+        {
+          "title": "Encyclopaedia Britannica, Anabaptist",
+          "url": "https://www.britannica.com/topic/Anabaptists"
+        }
+      ],
+      "disputed": false
+    },
+    {
+      "id": "anglican-supremacy",
+      "tradition": "anglicanism",
+      "title": "Act of Supremacy makes the English monarch head of the church",
+      "date": {
+        "display": "1534 CE",
+        "start": 1534,
+        "end": 1534,
+        "precision": "exact"
+      },
+      "parents": [
+        "roman-catholic-1054"
+      ],
+      "description": "The English Parliament declared Henry VIII supreme head of the Church of England. The English Reformation later developed a distinct Anglican tradition under Edward VI and Elizabeth I.",
+      "sources": [
+        {
+          "title": "Encyclopaedia Britannica, Act of Supremacy",
+          "url": "https://www.britannica.com/topic/Act-of-Supremacy-England-1534"
+        }
+      ],
+      "disputed": false
+    },
+    {
+      "id": "calvin-institutes",
+      "tradition": "reformed-christianity",
+      "title": "Calvin publishes the Institutes of the Christian Religion",
+      "date": {
+        "display": "1536 CE",
+        "start": 1536,
+        "end": 1536,
+        "precision": "exact"
+      },
+      "parents": [
+        "roman-catholic-1054"
+      ],
+      "description": "John Calvin published the first edition of the Institutes. His work in Geneva shaped the Reformed tradition, alongside the earlier reforms of Zwingli in Zurich.",
+      "sources": [
+        {
+          "title": "Encyclopaedia Britannica, John Calvin",
+          "url": "https://www.britannica.com/biography/John-Calvin/The-Institutes"
+        }
+      ],
+      "disputed": false
+    },
+    {
+      "id": "trent",
+      "tradition": "roman-catholic",
+      "title": "Council of Trent",
+      "date": {
+        "display": "1545-1563 CE",
+        "start": 1545,
+        "end": 1563,
+        "precision": "range"
+      },
+      "parents": [
+        "roman-catholic-1054"
+      ],
+      "description": "The Council of Trent defined Catholic doctrine in response to the Reformation and reformed church discipline and education.",
+      "sources": [
+        {
+          "title": "Encyclopaedia Britannica, Council of Trent",
+          "url": "https://www.britannica.com/event/Council-of-Trent"
+        }
+      ],
+      "disputed": false
+    },
+    {
+      "id": "vatican-ii",
+      "tradition": "roman-catholic",
+      "title": "Second Vatican Council",
+      "date": {
+        "display": "1962-1965 CE",
+        "start": 1962,
+        "end": 1965,
+        "precision": "range"
+      },
+      "parents": [
+        "trent"
+      ],
+      "description": "The Second Vatican Council renewed Catholic liturgy, encouraged engagement with the modern world, and promoted ecumenical and interfaith dialogue.",
+      "sources": [
+        {
+          "title": "Encyclopaedia Britannica, Second Vatican Council",
+          "url": "https://www.britannica.com/event/Second-Vatican-Council"
+        }
+      ],
+      "disputed": false
+    },
+    {
+      "id": "mani",
+      "tradition": "manichaeism",
+      "title": "Mani begins to preach",
+      "date": {
+        "display": "c. 240 CE",
+        "start": 240,
+        "end": 242,
+        "precision": "approximate"
+      },
+      "parents": [
+        "paul-mission",
+        "achaemenid-religion"
+      ],
+      "description": "Mani, raised in a Jewish-Christian baptist community in Babylonia, began to preach a dualist religion of light and darkness. Manichaeism combined elements from Christian, Zoroastrian and Buddhist traditions, so its founding is modelled as a merge. Buddhist influence is recorded as metadata because Buddhism is outside this prototype.",
+      "sources": [
+        {
+          "title": "Encyclopaedia Britannica, Manes (Mani)",
+          "url": "https://www.britannica.com/biography/Manes"
+        },
+        {
+          "title": "Encyclopaedia Britannica, Manichaeism",
+          "url": "https://www.britannica.com/topic/Manichaeism"
+        }
+      ],
+      "disputed": false,
+      "merge": true
+    },
+    {
+      "id": "muhammad-revelation",
+      "tradition": "islam",
+      "title": "Muhammad begins to preach in Mecca",
+      "date": {
+        "display": "c. 610 CE (traditional)",
+        "start": 610,
+        "end": 610,
+        "precision": "approximate"
+      },
+      "parents": [
+        "arabian-polytheism"
+      ],
+      "description": "According to Islamic tradition, Muhammad received his first revelation near Mecca around 610 CE and began to preach monotheism.",
+      "sources": [
+        {
+          "title": "Encyclopaedia Britannica, Islam",
+          "url": "https://www.britannica.com/topic/Islam"
+        }
+      ],
+      "disputed": false
+    },
+    {
+      "id": "hijrah",
+      "tradition": "islam",
+      "title": "Hijrah to Medina",
+      "date": {
+        "display": "622 CE",
+        "start": 622,
+        "end": 622,
+        "precision": "exact"
+      },
+      "parents": [
+        "muhammad-revelation"
+      ],
+      "description": "Muhammad and his followers emigrated from Mecca to Medina. The year of the Hijrah became the start of the Islamic calendar.",
+      "sources": [
+        {
+          "title": "Encyclopaedia Britannica, Hijrah",
+          "url": "https://www.britannica.com/event/Hijrah-Islam"
+        }
+      ],
+      "disputed": false
+    },
+    {
+      "id": "quran-uthman",
+      "tradition": "islam",
+      "title": "Quran collected in a standard written text",
+      "date": {
+        "display": "c. 650 CE (traditional)",
+        "start": 644,
+        "end": 656,
+        "precision": "approximate"
+      },
+      "parents": [
+        "hijrah"
+      ],
+      "description": "Islamic tradition holds that the caliph Uthman ordered a standard written text of the Quran. The history of the Quran's collection is discussed differently in traditional and academic scholarship.",
+      "sources": [
+        {
+          "title": "Encyclopaedia Britannica, Quran",
+          "url": "https://www.britannica.com/topic/Quran"
+        }
+      ],
+      "disputed": true,
+      "disputeNote": "Traditional and academic accounts of when and how the Quran was collected differ."
+    },
+    {
+      "id": "siffin",
+      "tradition": "ibadi-islam",
+      "title": "Battle of Siffin and the Kharijite movement",
+      "date": {
+        "display": "657 CE",
+        "start": 657,
+        "end": 657,
+        "precision": "exact"
+      },
+      "parents": [
+        "quran-uthman"
+      ],
+      "description": "At Siffin, Ali and Muawiya agreed to arbitration. Some of Ali's supporters rejected it and became the Kharijites. The Ibadi branch later developed from the moderate wing of this movement.",
+      "sources": [
+        {
+          "title": "Encyclopaedia Britannica, Battle of Siffin",
+          "url": "https://www.britannica.com/event/Battle-of-Siffin"
+        },
+        {
+          "title": "Encyclopaedia Britannica, Ibadiyyah",
+          "url": "https://www.britannica.com/topic/Ibadiyyah"
+        }
+      ],
+      "disputed": false
+    },
+    {
+      "id": "ibadi-emergence",
+      "tradition": "ibadi-islam",
+      "title": "Ibadi communities take shape",
+      "date": {
+        "display": "c. 8th century CE",
+        "start": 700,
+        "end": 800,
+        "precision": "approximate"
+      },
+      "parents": [
+        "siffin"
+      ],
+      "description": "The Ibadiyya emerged in Basra in the late 7th and 8th centuries and later established communities in Oman and North Africa.",
+      "sources": [
+        {
+          "title": "Encyclopaedia Britannica, Ibadiyyah",
+          "url": "https://www.britannica.com/topic/Ibadiyyah"
+        }
+      ],
+      "disputed": false
+    },
+    {
+      "id": "karbala",
+      "tradition": "shia-islam",
+      "title": "Death of Husayn at Karbala",
+      "date": {
+        "display": "680 CE",
+        "start": 680,
+        "end": 680,
+        "precision": "exact"
+      },
+      "parents": [
+        "quran-uthman"
+      ],
+      "description": "Husayn, grandson of Muhammad, was killed at Karbala by forces of the Umayyad caliph Yazid. The event became central to Shi'i identity and devotion.",
+      "sources": [
+        {
+          "title": "Encyclopaedia Britannica, Battle of Karbala",
+          "url": "https://www.britannica.com/event/Battle-of-Karbala"
+        },
+        {
+          "title": "Encyclopaedia Britannica, Shi'i",
+          "url": "https://www.britannica.com/topic/Shii"
+        }
+      ],
+      "disputed": false
+    },
+    {
+      "id": "ismaili-split",
+      "tradition": "shia-islam",
+      "title": "Succession dispute leading to the Isma'ili branch",
+      "date": {
+        "display": "765 CE",
+        "start": 765,
+        "end": 765,
+        "precision": "approximate"
+      },
+      "parents": [
+        "karbala"
+      ],
+      "description": "After the death of Ja'far al-Sadiq, Shi'i groups differed over his successor. Those who followed his son Isma'il or Isma'il's son became the Isma'ilis.",
+      "sources": [
+        {
+          "title": "Encyclopaedia Britannica, Isma'iliyyah",
+          "url": "https://www.britannica.com/topic/Ismailite"
+        }
+      ],
+      "disputed": false
+    },
+    {
+      "id": "sunni-consolidation",
+      "tradition": "sunni-islam",
+      "title": "Sunni tradition consolidates around hadith and the schools of law",
+      "date": {
+        "display": "c. 8th-9th century CE",
+        "start": 750,
+        "end": 900,
+        "precision": "range"
+      },
+      "parents": [
+        "quran-uthman"
+      ],
+      "description": "Sunni Islam took shape gradually as scholars collected hadith and formed schools of law, and as the community recognised the first four caliphs. It was not founded at a single moment.",
+      "sources": [
+        {
+          "title": "Encyclopaedia Britannica, Sunnite",
+          "url": "https://www.britannica.com/topic/Sunnite"
+        }
+      ],
+      "disputed": true,
+      "disputeNote": "Sunni identity developed over centuries; any single date is a simplification."
+    },
+    {
+      "id": "sufism-emergence",
+      "tradition": "sufism",
+      "title": "Early Islamic asceticism and mysticism",
+      "date": {
+        "display": "c. 8th-9th century CE",
+        "start": 700,
+        "end": 900,
+        "precision": "range"
+      },
+      "parents": [
+        "quran-uthman"
+      ],
+      "description": "Ascetics and mystics such as Hasan al-Basri and later Rabia of Basra shaped early Sufism. Sufi orders formed later. Sufism developed mainly within Sunni Islam but also exists in Shi'i contexts. In this model Sufism branches from early Islam, because it developed across Islamic traditions rather than from Sunni Islam alone.",
+      "sources": [
+        {
+          "title": "Encyclopaedia Britannica, Sufism",
+          "url": "https://www.britannica.com/topic/Sufism"
+        }
+      ],
+      "disputed": false
+    },
+    {
+      "id": "druze",
+      "tradition": "druze",
+      "title": "Druze faith proclaimed in Fatimid Egypt",
+      "date": {
+        "display": "1017 CE",
+        "start": 1017,
+        "end": 1021,
+        "precision": "approximate"
+      },
+      "parents": [
+        "ismaili-split"
+      ],
+      "description": "Under the Fatimid caliph al-Hakim, missionaries including Hamza ibn Ali proclaimed a new teaching that became the Druze faith. The community later closed to converts.",
+      "sources": [
+        {
+          "title": "Encyclopaedia Britannica, Druze",
+          "url": "https://www.britannica.com/topic/Druze"
+        }
+      ],
+      "disputed": false
+    },
+    {
+      "id": "bab",
+      "tradition": "bahai-faith",
+      "title": "The Bab declares his mission",
+      "date": {
+        "display": "1844 CE",
+        "start": 1844,
+        "end": 1844,
+        "precision": "exact"
+      },
+      "parents": [
+        "ismaili-split"
+      ],
+      "description": "In Shiraz, Sayyid Ali Muhammad declared himself the Bab, beginning the Babi movement within Twelver Shi'i Islam. The Baha'i Faith grew out of this movement.",
+      "sources": [
+        {
+          "title": "Encyclopaedia Britannica, the Bab",
+          "url": "https://www.britannica.com/biography/the-Bab"
+        },
+        {
+          "title": "Encyclopaedia Britannica, Baha'i faith",
+          "url": "https://www.britannica.com/topic/Bahai-faith"
+        }
+      ],
+      "disputed": false,
+      "simplified": "The parent branch is Shia Islam; the Twelver and Shaykhi background is not modelled as a separate branch in this prototype."
+    },
+    {
+      "id": "bahaullah",
+      "tradition": "bahai-faith",
+      "title": "Baha'u'llah announces his mission",
+      "date": {
+        "display": "1863 CE",
+        "start": 1863,
+        "end": 1863,
+        "precision": "exact"
+      },
+      "parents": [
+        "bab"
+      ],
+      "description": "In Baghdad, Baha'u'llah announced that he was the messenger foretold by the Bab. His followers became the Baha'i community.",
+      "sources": [
+        {
+          "title": "Encyclopaedia Britannica, Baha'i faith",
+          "url": "https://www.britannica.com/topic/Bahai-faith"
+        }
+      ],
+      "disputed": false
+    },
+    {
+      "id": "safavid-shia",
+      "tradition": "shia-islam",
+      "title": "Safavids make Twelver Shi'ism the state religion of Iran",
+      "date": {
+        "display": "1501 CE",
+        "start": 1501,
+        "end": 1501,
+        "precision": "exact"
+      },
+      "parents": [
+        "ismaili-split"
+      ],
+      "description": "Shah Ismail I founded the Safavid dynasty and proclaimed Twelver Shi'ism the state religion of Iran, shaping the religious map of the region.",
+      "sources": [
+        {
+          "title": "Encyclopaedia Britannica, Shi'i",
+          "url": "https://www.britannica.com/topic/Shii"
+        }
+      ],
+      "disputed": false
+    }
+  ],
+  "influences": [
+    {
+      "from": "mesopotamian-religion",
+      "to": "canaanite-religion",
+      "note": "Canaanite religion shared motifs and deities with Mesopotamian traditions; this is cultural influence, not descent.",
+      "disputed": false,
+      "sources": [
+        {
+          "title": "Encyclopaedia Britannica, Canaanite religion",
+          "url": "https://www.britannica.com/topic/Canaanite-religion"
+        }
+      ]
+    },
+    {
+      "from": "egyptian-religion",
+      "to": "israelite-religion",
+      "note": "A popular idea links Akhenaten's Atenism with Israelite monotheism. Most scholars regard a direct link as unproven.",
+      "disputed": true,
+      "sources": [
+        {
+          "title": "Encyclopaedia Britannica, Akhenaten: religion of the Aton",
+          "url": "https://www.britannica.com/biography/Akhenaten/Religion-of-the-Aton"
+        }
+      ]
+    },
+    {
+      "from": "zoroastrianism",
+      "to": "judaism",
+      "note": "Ideas about angels, resurrection and final judgement in later Jewish texts are sometimes linked to Iranian religion. The extent and direction of influence are debated.",
+      "disputed": true,
+      "sources": [
+        {
+          "title": "Encyclopaedia Britannica, Zoroastrianism",
+          "url": "https://www.britannica.com/topic/Zoroastrianism"
+        },
+        {
+          "title": "Encyclopaedia Britannica, Judaism",
+          "url": "https://www.britannica.com/topic/Judaism"
+        }
+      ]
+    },
+    {
+      "from": "zoroastrianism",
+      "to": "christianity",
+      "note": "Some scholars see Iranian influence on Christian eschatology, often mediated through Judaism. This is debated.",
+      "disputed": true,
+      "sources": [
+        {
+          "title": "Encyclopaedia Britannica, Zoroastrianism",
+          "url": "https://www.britannica.com/topic/Zoroastrianism"
+        }
+      ]
+    },
+    {
+      "from": "judaism",
+      "to": "islam",
+      "note": "The Quran refers to Jewish scripture and prophets, and Jewish communities lived in Arabia. Modelled as influence, not descent.",
+      "disputed": false,
+      "sources": [
+        {
+          "title": "Encyclopaedia Britannica, Islam",
+          "url": "https://www.britannica.com/topic/Islam"
+        }
+      ]
+    },
+    {
+      "from": "christianity",
+      "to": "islam",
+      "note": "The Quran refers to Jesus and Christian communities, and Christians lived in Arabia and neighbouring regions. Modelled as influence, not descent.",
+      "disputed": false,
+      "sources": [
+        {
+          "title": "Encyclopaedia Britannica, Islam",
+          "url": "https://www.britannica.com/topic/Islam"
+        }
+      ]
+    },
+    {
+      "from": "buddhism",
+      "to": "manichaeism",
+      "note": "Mani spent time in India and Manichaeism adopted Buddhist elements. Buddhism is outside this prototype, so the influence is metadata only.",
+      "disputed": false,
+      "external": true,
+      "sources": [
+        {
+          "title": "Encyclopaedia Britannica, Manichaeism",
+          "url": "https://www.britannica.com/topic/Manichaeism"
+        }
+      ]
+    }
+  ]
+}

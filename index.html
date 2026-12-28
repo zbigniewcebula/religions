@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Religions History Tree</title>
+  <link rel="stylesheet" href="preview/styles.css">
+</head>
+<body>
+  <header class="top">
+    <div>
+      <h1>Religions History Tree</h1>
+      <p class="subtitle">A Git history of religions: each tradition is a branch, each commit is an event. Prototype: from animism to the Abrahamic religions.</p>
+    </div>
+    <div class="controls">
+      <label>Search
+        <input id="search" type="search" placeholder="Event, tradition or date">
+      </label>
+      <label>Region
+        <select id="region"><option value="">All regions</option></select>
+      </label>
+      <label class="check"><input id="influences" type="checkbox" checked> Show influences</label>
+    </div>
+  </header>
+  <p id="root-note" class="note"></p>
+  <main>
+    <section class="tree-wrap" aria-label="History tree">
+      <svg id="tree" role="img" aria-label="Tree of religious traditions and events"></svg>
+    </section>
+    <aside id="details" class="details" aria-live="polite">
+      <h2>Event details</h2>
+      <p>Select an event in the tree to see its date, description, sources and Git commit.</p>
+    </aside>
+  </main>
+  <section class="legend">
+    <span><i class="swatch line"></i> Descent or continuation</span>
+    <span><i class="swatch merge"></i> Merge of several traditions</span>
+    <span><i class="swatch influence"></i> Influence (metadata, not descent)</span>
+    <span><i class="swatch disputed"></i> Disputed date or claim</span>
+  </section>
+  <section class="list-wrap">
+    <h2>Events in chronological order</h2>
+    <ol id="event-list"></ol>
+  </section>
+  <footer>
+    <p>Historical dates are stored in the data and commit messages. Git commit timestamps are fixed generator dates, because Git rejects dates before 1970.</p>
+    <p>View the same history in Git: <code>git log --graph --oneline --decorate --glob="refs/heads/history/*"</code></p>
+  </footer>
+  <script src="preview/history-data.js"></script>
+  <script src="preview/app.js"></script>
+</body>
+</html>
